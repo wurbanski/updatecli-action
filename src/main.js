@@ -134,7 +134,7 @@ export async function getVersionFromFileContent(versionFile) {
   let versionRegExp
   const versionFileName = path.basename(versionFile)
   if (versionFileName == '.tool-versions') {
-    versionRegExp = /^(updatecli\s+)(?:\S*-)?(?<version>v(\d+)(\.\d+)(\.\d+))$/m
+    versionRegExp = /^(updatecli\s+)(?:\S*-)?(?<version>(\d+)(\.\d+)(\.\d+))$/m
   } else if (versionFileName) {
     versionRegExp = /(?<version>(v\d+\S*))(\s|$)/
   } else {
